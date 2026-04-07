@@ -1,0 +1,108 @@
+.login-popup{
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background-color: #00000090;
+    display: grid;
+}
+.login-popup-container{
+    place-self: center;
+    width: max(28vw,360px);
+    color: #808080;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 25px 30px;
+    border-radius: 8px;
+    font-size: 14px;
+    animation: fadeIn 0.5s;
+}
+.login-popup-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+}
+.login-popup-title img{
+    width: 16px;
+    cursor: pointer;
+}
+.login-popup-inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.login-popup-inputs input{
+    outline: none;
+    border: 1px solid #C9C9C9;
+    padding: 10px;
+    border-radius: 4px;
+}
+.login-popup-inputs select{
+    outline: none;
+    border: 1px solid #C9C9C9;
+    padding: 10px;
+    border-radius: 4px;
+    background: white;
+}
+.login-popup-multi-field{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.login-popup-multi-field > div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.login-popup-type-row{
+    display: flex;
+    gap: 10px;
+}
+.login-popup-type-pill{
+    border: 1px solid #ffd2c7;
+    background: #fff;
+    color: #475569;
+    border-radius: 999px;
+    padding: 7px 14px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+.login-popup-type-pill.active{
+    background: #FF4C24;
+    border-color: #FF4C24;
+    color: #fff;
+}
+.login-popup-container button{
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    color: white;
+    background-color: #FF4C24;
+    font-size: 15px;
+    cursor: pointer;
+}
+.login-popup-container .secondary-btn{
+    background: #fff1ec;
+    color: #FF4C24;
+}
+.login-popup-condition{
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    margin-top: -15px;
+}
+
+.login-popup-condition input{
+    margin-top: 5px;
+}
+
+
+.login-popup p span{
+    color: #FF4C24;
+    font-weight: 500;
+    cursor: pointer;
+}

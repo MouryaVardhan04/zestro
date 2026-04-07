@@ -1,0 +1,272 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: var(--admin-navbar-height);
+    padding: 8px 4%;
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Brand/Logo Section */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-logo{
+    width: 120px;
+    height: 44px;
+    object-fit: contain;
+    display: block;
+}
+
+.navbar-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+/* Profile Section */
+.navbar-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.navbar-bell-wrap {
+    position: relative;
+}
+
+.notif-bell-btn {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    position: relative;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    transition: all 0.2s ease;
+}
+
+.notif-bell-btn:hover {
+    background: #f9fafb;
+    border-color: #d1d5db;
+    color: #374151;
+}
+
+.notif-bell-btn:active {
+    background: #f3f4f6;
+}
+
+.notif-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #ef4444;
+    color: #fff;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+    min-width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.notif-dropdown {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 10px);
+    width: 320px;
+    max-height: 360px;
+    overflow-y: auto;
+    border: 1px solid #edf2f7;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.15);
+    z-index: 150;
+}
+
+.notif-dropdown-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.notif-dropdown-header button {
+    border: 0;
+    background: transparent;
+    color: tomato;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.notif-empty {
+    padding: 12px;
+    color: #6b7280;
+}
+
+.notif-item {
+    width: 100%;
+    text-align: left;
+    border: 0;
+    border-bottom: 1px solid #f8fafc;
+    background: #fff;
+    padding: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.notif-item:hover {
+    background: #f8fafc;
+}
+
+.notif-item.unread {
+    background: #fef2f2;
+    border-left: 3px solid #ef4444;
+}
+
+.notif-item.unread:hover {
+    background: #fee2e2;
+}
+
+.notif-item-head {
+    display: grid;
+    grid-template-columns: 24px 1fr auto;
+    align-items: center;
+    gap: 8px;
+}
+
+.notif-item-head img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #e5e7eb;
+}
+
+.notif-item-head strong {
+    font-size: 13px;
+}
+
+.notif-item-head small {
+    font-size: 10px;
+    color: #9ca3af;
+}
+
+.notif-item p,
+.notif-item small {
+    margin: 2px 0 0;
+}
+
+.notif-item p {
+    color: #374151;
+    font-size: 13px;
+}
+
+.notif-item.unread {
+    background: #fff7f4;
+}
+
+.notif-item.unread .notif-item-head strong,
+.notif-item.unread p {
+    font-weight: 700;
+}
+
+.notif-item small {
+    display: none;
+}
+
+.navbar-meta {
+    text-align: right;
+}
+
+.navbar-meta p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.navbar-meta small {
+    color: #6b7280;
+}
+
+.logout-btn {
+    border: 1px solid #e5e7eb;
+    background: #fff;
+    border-radius: 8px;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.navbar-profile-image{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e0e0e0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 8px 2%;
+    }
+    
+    .navbar-logo {
+        width: 96px;
+        height: 36px;
+    }
+    
+    .navbar-title {
+        font-size: 18px;
+    }
+    
+    .navbar-profile-image {
+        width: 35px;
+        height: 35px;
+    }
+
+    .navbar-meta {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar-title {
+        display: none;
+    }
+    
+    .navbar-logo {
+        width: 80px;
+        height: 30px;
+    }
+}

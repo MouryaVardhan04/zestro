@@ -1,0 +1,274 @@
+.restaurant-summary {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px;
+    background: #fff;
+    width: min(860px, 100%);
+}
+
+.restaurant-summary h4 {
+    margin-bottom: 6px;
+}
+
+.menu-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 280px);
+    gap: 14px;
+    width: 100%;
+    justify-content: flex-start;
+}
+
+.menu-controls {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    max-width: 700px;
+}
+
+.menu-controls input,
+.menu-controls select {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.menu-controls input {
+    flex: 1;
+}
+
+.category-filter-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.category-pill {
+    border: 1px solid #d1d5db;
+    border-radius: 999px;
+    background: #fff;
+    padding: 6px 12px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.category-pill.active {
+    background: #111827;
+    color: #fff;
+    border-color: #111827;
+}
+
+.menu-category-section {
+    width: 100%;
+}
+
+.menu-category-title {
+    margin: 6px 0 10px;
+    font-size: 18px;
+    color: #1f2937;
+}
+
+.menu-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+    overflow: hidden;
+    width: 280px;
+    min-height: 410px;
+    position: relative;
+}
+
+.card-edit-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: 0;
+    background: rgba(17, 24, 39, 0.85);
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: all 0.2s ease;
+}
+
+.menu-card:hover .card-edit-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.menu-card-content {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-card-content h4 {
+    margin: 0;
+}
+
+.menu-card-content p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.menu-card-description {
+    min-height: 40px;
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.menu-card-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #374151;
+}
+
+.availability-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2px;
+}
+
+.availability-switch {
+    width: 44px;
+    height: 24px;
+    border-radius: 999px;
+    border: 0;
+    background: #d1d5db;
+    padding: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background 0.2s ease;
+}
+
+.availability-switch.on {
+    background: #22c55e;
+}
+
+.availability-knob {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #fff;
+    transform: translateX(0);
+    transition: transform 0.2s ease;
+}
+
+.availability-switch.on .availability-knob {
+    transform: translateX(20px);
+}
+
+.edit-popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 24, 39, 0.45);
+    display: grid;
+    place-items: center;
+    z-index: 999;
+}
+
+.edit-popup {
+    width: min(520px, 94vw);
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.edit-popup h3 {
+    margin: 0;
+}
+
+.edit-popup input,
+.edit-popup textarea {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+
+@media (max-width: 640px) {
+    .menu-controls {
+        flex-direction: column;
+    }
+
+    .menu-card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-card {
+        width: 100%;
+    }
+}
+
+.edit-veg-nonveg {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.edit-veg-nonveg p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.veg-nonveg-options {
+    display: flex;
+    gap: 15px;
+}
+
+.veg-option, .nonveg-option {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    color: #374151;
+    cursor: pointer;
+    user-select: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    transition: all 0.2s ease;
+}
+
+.veg-option input, .nonveg-option input {
+    margin: 0;
+}
+
+.veg-option.active {
+    background: #f0f9f0;
+    border-color: #22c55e;
+    color: #15803d;
+}
+
+.nonveg-option.active {
+    background: #fef2f2;
+    border-color: #ef4444;
+    color: #dc2626;
+}
+
+.veg-icon, .nonveg-icon {
+    font-size: 16px;
+}

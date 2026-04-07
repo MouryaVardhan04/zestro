@@ -1,0 +1,120 @@
+.add{
+    width: 70%;
+    margin-left: max(5vw,25px);
+    margin-top: 50px;
+    color: #6D6D6D;
+    font-size: 16px;
+}
+.add form{
+   gap: 20px;
+}
+.add-img-upload img{
+    width: 120px;
+}
+.add-product-name, .add-product-description{
+    width: max(40%,280px);
+}
+.add-product-name input ,.add-product-description textarea{
+    padding: 10px 10px;
+}
+.add-product-name select{
+    padding: 10px;
+}
+.add-category-price{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.add-category-price select,.add-category-price input{
+    min-width: 180px;
+    padding: 10px;
+}
+
+.add-tags {
+    width: 100%;
+    max-width: 700px;
+}
+
+.tag-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag-pill {
+    border: 1px solid #d1d5db;
+    border-radius: 999px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #374151;
+    cursor: pointer;
+    user-select: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff;
+}
+
+.tag-pill input {
+    margin: 0;
+}
+
+.tag-pill.active {
+    background: #fff1ed;
+    border-color: tomato;
+    color: #9a3412;
+}
+
+.add-veg-nonveg {
+    width: 100%;
+    max-width: 700px;
+}
+
+.veg-nonveg-options {
+    display: flex;
+    gap: 15px;
+}
+
+.veg-option, .nonveg-option {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #374151;
+    cursor: pointer;
+    user-select: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    transition: all 0.2s ease;
+}
+
+.veg-option input, .nonveg-option input {
+    margin: 0;
+}
+
+.veg-option.active {
+    background: #f0f9f0;
+    border-color: #22c55e;
+    color: #15803d;
+}
+
+.nonveg-option.active {
+    background: #fef2f2;
+    border-color: #ef4444;
+    color: #dc2626;
+}
+
+.veg-icon, .nonveg-icon {
+    font-size: 16px;
+}
+
+.add-btn{
+    max-width: 120px;
+    border: none;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}

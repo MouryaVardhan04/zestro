@@ -1,0 +1,97 @@
+@keyframes slideInFromRight {
+    0% { transform: translateX(100%); opacity: 0; }
+    100% { transform: translateX(0); opacity: 1; }
+}
+
+.my-profile {
+  margin: 40px 0 90px;
+  animation: slideInFromRight 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.my-profile-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 22px;
+  background: #fff;
+}
+
+.my-profile-card h1 {
+  margin: 0 0 20px;
+  color: #0f172a;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.profile-grid label {
+  font-size: 12px;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: .3px;
+}
+
+.profile-grid p {
+  margin: 4px 0 0;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.profile-address-block {
+  margin-top: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+  background: #f8fafc;
+}
+
+.profile-address-block h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.profile-address-block p {
+  margin: 0;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.profile-address-block small {
+  color: #64748b;
+}
+
+.saved-addresses-list {
+  display: grid;
+  gap: 10px;
+}
+
+.saved-address-item {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px;
+}
+
+.saved-address-item strong {
+  color: #9a3412;
+}
+
+.saved-address-item p {
+  margin: 4px 0;
+}
+
+.profile-loading {
+  color: #64748b;
+}
+
+.no-address-text {
+  color: #64748b;
+}
+
+@media (max-width: 700px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}

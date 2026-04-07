@@ -1,0 +1,208 @@
+.dining-page {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.dining-page .module-header {
+  margin-bottom: 2px;
+}
+
+.dining-page .module-header h2 {
+  margin-bottom: 2px;
+}
+
+.dining-page .module-header p {
+  margin-bottom: 4px;
+}
+
+.dining-form {
+  width: 100%;
+  max-width: 1280px;
+  border: 1px solid #fde4dc;
+  background: linear-gradient(180deg, #fff 0%, #fffaf8 100%);
+  margin-top: 0;
+}
+
+.dining-availability-pill {
+  align-self: flex-start;
+  margin: -4px 0 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.dining-availability-pill.enabled {
+  background: #ecfdf3;
+  color: #067647;
+  border: 1px solid #a6f4c5;
+}
+
+.dining-availability-pill.disabled {
+  background: #fef3f2;
+  color: #b42318;
+  border: 1px solid #fecdca;
+}
+
+.booking-basic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.dining-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.dining-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dining-field > label {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #344054;
+}
+
+.quick-date-row,
+.meal-section-row,
+.slot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dining-form button.quick-pill,
+.dining-form button.meal-pill,
+.dining-form button.slot-pill {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #374151;
+  border-radius: 999px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all .15s ease;
+}
+
+.dining-form button.quick-pill:hover,
+.dining-form button.meal-pill:hover,
+.dining-form button.slot-pill:hover {
+  border-color: #fdba74;
+  background: #fff7ed;
+}
+
+.dining-form button.quick-pill.active,
+.dining-form button.meal-pill.active,
+.dining-form button.slot-pill.active {
+  border-color: tomato;
+  background: #fff0ed;
+  color: #9a3412;
+  font-weight: 600;
+}
+
+.dining-form button.meal-pill:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+  background: #f9fafb;
+}
+
+.slot-grid {
+  margin-top: -2px;
+}
+
+.slot-pill {
+  min-width: 104px;
+  text-align: center;
+}
+
+.slot-hint {
+  color: #b45309;
+  font-size: 13px;
+  margin-top: -2px;
+}
+
+.booking-submit-btn {
+  background: tomato;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 600;
+}
+
+.booking-cancel-btn {
+  background: #dc2626;
+}
+
+.dining-table-wrap {
+  margin-top: 16px;
+  background: #fff;
+}
+
+.dining-loading {
+  padding: 14px;
+}
+
+.restaurant-table td small {
+  color: #6b7280;
+}
+
+.restaurant-table td .row-actions {
+  flex-wrap: wrap;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-badge.booked {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.status-badge.confirmed {
+  background: #ecfeff;
+  color: #0e7490;
+}
+
+.status-badge.seated {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.status-badge.completed {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.status-badge.cancelled {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+@media (max-width: 900px) {
+  .dining-form {
+    max-width: 100%;
+  }
+
+  .booking-basic-grid,
+  .dining-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .slot-pill {
+    min-width: 96px;
+    font-size: 12px;
+  }
+}

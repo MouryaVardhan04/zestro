@@ -1,0 +1,62 @@
+.complaints-toolbar-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.restaurant-complaint-list {
+  display: grid;
+  gap: 12px;
+}
+
+.restaurant-complaint-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+  background: #fcfcff;
+}
+
+.restaurant-complaint-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.restaurant-complaint-top h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.restaurant-complaint-status {
+  border: 1px solid #dbeafe;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.restaurant-complaint-card p {
+  margin: 0;
+  color: #475569;
+  font-size: 13px;
+}
+
+.restaurant-complaint-card textarea,
+.restaurant-complaint-card button {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.restaurant-complaint-card button {
+  width: fit-content;
+  background: tomato;
+  color: #fff;
+  border: 0;
+  cursor: pointer;
+}

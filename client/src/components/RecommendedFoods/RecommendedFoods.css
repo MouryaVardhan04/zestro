@@ -1,0 +1,40 @@
+.recommended-container {
+    padding: 30px 4%;
+    margin-top: 10px;
+}
+
+.recommended-header {
+    margin-bottom: 24px;
+}
+
+.recommended-header h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #4b5563;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.recommended-header p {
+    font-size: 15px;
+    color: #6b7280;
+    margin-top: 4px;
+}
+
+.recommended-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .recommended-container {
+        padding: 20px 5%;
+    }
+    
+    .recommended-header h2 {
+        font-size: 22px;
+    }
+}
